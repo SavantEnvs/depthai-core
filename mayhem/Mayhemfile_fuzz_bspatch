@@ -1,0 +1,9 @@
+project: savantenvs/depthai-core
+target: fuzz_bspatch
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_bspatch/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_bspatch
+    libfuzzer: true
+    timeout: 5

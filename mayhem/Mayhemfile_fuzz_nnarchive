@@ -1,0 +1,9 @@
+project: savantenvs/depthai-core
+target: fuzz_nnarchive
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_nnarchive/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_nnarchive
+    libfuzzer: true
+    timeout: 5
